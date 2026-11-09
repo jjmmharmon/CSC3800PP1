@@ -1,0 +1,41 @@
+CSC 3800 Project Part 1 — Testing Guide
+
+DATABASE
+- Database: ACMJonathan
+- MySQL username in XAMPP default setup: root
+- MySQL password in this starter: blank
+- Import task2_database.sql in phpMyAdmin.
+
+COPY TO XAMPP
+1. Extract the CSC3800PP1 folder into C:\xampp\htdocs\
+2. Start Apache and MySQL in the XAMPP Control Panel.
+3. Open http://localhost/phpmyadmin/
+4. Select Import and import task2_database.sql.
+5. Open http://localhost/CSC3800PP1/login.html
+
+TEST TASK 1 VALIDATION
+- First name: use a number, such as Jon123. Expected: first-name alert.
+- Last name: use a number, such as Harmon123. Expected: last-name alert.
+- Email: use jon@example.com. Expected: UNCP email alert.
+- Valid email must end in @uncp.edu.
+Capture screenshots of at least two invalid cases for the assignment.
+
+TEST REGISTRATION / LOGIN
+1. Enter a new name, UNCP email, unique username, password, and deposit.
+2. Submit. The browser should return to login.html with a registration message.
+3. In phpMyAdmin, open memberPW and member. Confirm the new row is in both.
+4. Log in with the new username and password. A welcome page should appear.
+5. Try an incorrect password. The login page should show an error message.
+
+IMPORTANT DATABASE NOTE
+The starter SQL inserts the known Ray and Selva login rows into memberPW,
+but the assignment text does not provide all matching member details in text.
+For the full member table mock-up data, use the exact values shown in the
+professor's screenshots. The new registration flow will create matching rows.
+
+IMPORTANT SECURITY NOTE
+The assignment explicitly asks for an intentionally insecure Part 1 version.
+These PHP examples use direct SQL string interpolation and SHA-1 to match
+that exercise. Do not publish this project to the internet or reuse this
+authentication code in a real application. Part 3 requires prepared statements
+and stronger password handling.
