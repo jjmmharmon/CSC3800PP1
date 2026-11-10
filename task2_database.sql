@@ -5,7 +5,8 @@
 CREATE DATABASE IF NOT EXISTS ACMJonathan;
 USE ACMJonathan;
 
--- Create memberPW table
+-- memberPW stores login information.
+-- MemberNo is generated here and is used to connect the member record.
 CREATE TABLE IF NOT EXISTS memberPW (
     MemberNo INT NOT NULL AUTO_INCREMENT,
     UserName VARCHAR(50) NOT NULL,
@@ -15,7 +16,8 @@ CREATE TABLE IF NOT EXISTS memberPW (
     UNIQUE KEY unique_username (UserName)
 ) ENGINE=InnoDB;
 
--- Create member table
+-- member stores personal/member information.
+-- MemberNo is the primary key and references memberPW.MemberNo.
 CREATE TABLE IF NOT EXISTS member (
     MemberNo INT NOT NULL,
     FirstName VARCHAR(50) NOT NULL,
