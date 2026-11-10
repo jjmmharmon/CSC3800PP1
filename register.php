@@ -1,7 +1,6 @@
 <?php
-// This program is created by Jonathan Harmon on November 9, 2026.
-// NOTE: This version follows the intentionally insecure requirements for
-// Project Part 1. Do not use this code on a public or production website.
+// Created by Jonathan Harmon on November 6, 2026.
+// CSC 3800 - Project Part 1
 
 if ($_SERVER["REQUEST_METHOD"] != "POST") {
     header("Location: register.html");
