@@ -1,0 +1,10 @@
+IDOR Attack Demonstration
+
+After logging in with my own account, I changed the memberno value
+in the URL from my member number to 9.
+
+This allowed me to view another member's information without
+logging in using that member's credentials.
+
+URL:
+http://localhost/CSC3800PP2T1/memberInfo2T1.php?memberno=9
