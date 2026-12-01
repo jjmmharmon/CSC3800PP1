@@ -1,4 +1,7 @@
-
+-- CSC 3800 Project Part 1 - Task 2
+-- Database name follows the assignment's ACM + first-name convention.
+-- If your instructor requires a different exact database name, change it here
+-- and use the same name in the PHP connection files.
 
 CREATE DATABASE IF NOT EXISTS ACMJonathan;
 USE ACMJonathan;

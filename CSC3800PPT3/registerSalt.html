@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACM Member Registration - Salt</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f4f6f8;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        form {
+            background-color: white;
+            padding: 20px;
+            max-width: 400px;
+            border-radius: 8px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+        }
+
+        input {
+            width: 100%;
+            padding: 9px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            margin-top: 18px;
+            padding: 10px 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>ACM Member Registration</h1>
+
+    <form action="registerSalt.php" method="POST">
+
+        <label for="uName">Username:</label>
+        <input type="text" id="uName" name="uName" required>
+
+        <label for="pw">Password:</label>
+        <input type="password" id="pw" name="pw" required>
+
+        <label for="eMail">Email:</label>
+        <input type="email" id="eMail" name="eMail" required>
+
+        <label for="fName">First Name:</label>
+        <input type="text" id="fName" name="fName" required>
+
+        <label for="lName">Last Name:</label>
+        <input type="text" id="lName" name="lName" required>
+
+        <label for="deposit">Deposit:</label>
+        <input type="number" id="deposit" name="deposit"
+               min="0" step="0.01" value="25.00" required>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <p>
+        Already registered?
+        <a href="loginSalt.html">Return to Login</a>
+    </p>
+
+</body>
+</html>

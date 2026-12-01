@@ -1,5 +1,7 @@
 
 <?php
+// Created by Jonathan Harmon on November 16, 2026.
+// Part 2 - Task 3: Member registration.
 
 $message = "";
 

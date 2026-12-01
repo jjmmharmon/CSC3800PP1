@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACM Member Login - Task 3</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f4f6f8;
+        }
+
+        h1 {
+            color: #222;
+        }
+
+        table {
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        input {
+            padding: 7px;
+            width: 220px;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            width: auto;
+            padding: 8px 16px;
+            cursor: pointer;
+        }
+
+        #msg {
+            color: red;
+        }
+    </style>
+
+    <script>
+        // Display messages passed from the PHP page.
+        window.onload = function () {
+            const urlParams = new URLSearchParams(window.location.search);
+            const msg = urlParams.get("msg");
+
+            if (msg) {
+                document.getElementById("msg").textContent = msg;
+            }
+        };
+    </script>
+</head>
+
+<body>
+
+    <h1>ACM Member Login</h1>
+
+    <p id="msg"></p>
+
+    <form action="login2T3.php" method="post">
+
+        <table>
+            <tr>
+                <td>
+                    <label for="uName">Username:</label>
+                </td>
+                <td>
+                    <input type="text" id="uName" name="uName" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="pw">Password:</label>
+                </td>
+                <td>
+                    <input type="password" id="pw" name="pw" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <input type="submit" value="Login">
+                </td>
+                <td>
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+        </table>
+
+    </form>
+
+    <p>
+        Don't have an account?
+        <a href="register2T3.php">Register here</a>.
+    </p>
+
+</body>
+</html>

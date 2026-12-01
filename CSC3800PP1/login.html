@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACM Login Page</title>
+
+    <script>
+        window.onload = function () {
+            const urlParams = new URLSearchParams(window.location.search);
+            const msg = urlParams.get("msg");
+            const err = urlParams.get("error");
+
+            if (msg) {
+                document.getElementById("msg").textContent = msg;
+            }
+
+            if (err) {
+                document.getElementById("error").textContent = err;
+            }
+        };
+    </script>
+</head>
+<body>
+    <p id="error" style="color:red;"></p>
+
+    <h1>Login</h1>
+
+    <form action="login.php" method="post">
+        <table>
+            <tr>
+                <td><label for="uName">User name:</label></td>
+                <td><input id="uName" name="uName" type="text" required></td>
+            </tr>
+            <tr>
+                <td><label for="pw">Password:</label></td>
+                <td><input id="pw" name="pw" type="password" required></td>
+            </tr>
+            <tr>
+                <td><input type="submit" value="Submit"></td>
+                <td><input type="reset" value="Reset"></td>
+            </tr>
+        </table>
+    </form>
+
+    <hr>
+
+    <p id="msg">
+        If you are new, you have to <a href="register.html">register</a> here.
+    </p>
+</body>
+</html>
